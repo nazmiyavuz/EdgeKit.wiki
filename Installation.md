@@ -1,4 +1,4 @@
-### CocoaPods
+# CocoaPods
 
 Simply add the following line to your Podfile:
 
@@ -6,7 +6,7 @@ Simply add the following line to your Podfile:
 pod 'EdgeKit'
 ```
 
-##### For the stable version
+## For the stable version
 
 ```ruby
 pod 'EdgeKit', :git => 'https://github.com/nazmiyavuz/EdgeKit.git', :branch => 'main'
@@ -25,13 +25,13 @@ target '<Your Target Name>' do
 end
 ```
 
-##### For the exact version
+## For the exact version
 
 ```ruby
 pod 'EdgeKit', '~> 1.0.5'
 ```
 
-### Swift Package Manager
+# Swift Package Manager
 
 EdgeKit is available through [Swift Package Manager](https://swift.org/package-manager/). To install
 it, in Xcode select `File` > `Add Package Dependencies...` and add EdgeKit repository URL:
