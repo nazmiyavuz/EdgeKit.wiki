@@ -1,0 +1,3 @@
+[Installation](https://github.com/nazmiyavuz/EdgeKit/wiki/Installation) / 
+[License](https://github.com/nazmiyavuz/EdgeKit/wiki/License) / 
+[Usage](https://github.com/nazmiyavuz/EdgeKit/wiki/Usage)
