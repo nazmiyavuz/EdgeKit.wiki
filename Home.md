@@ -11,7 +11,3 @@ To run the example project, clone the repo, and run `pod install` from the Examp
 
 - iOS 12.0+
 - Swift 6.0
-
-## License
-
-EdgeKit is available under the MIT license. See the [LICENSE](https://github.com/nazmiyavuz/EdgeKit/blob/main/LICENSE) file for more info.
